@@ -1,0 +1,13 @@
+{
+  "name": "Schulung",
+  "dockerComposeFile": "compose.yaml",
+  "service": "devcontainer",
+  "workspaceFolder": "/workspace",
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "extensions": ["cweijan.vscode-postgresql-client2"]
+    }
+  },
+  "remoteUser": "vscode"
+}
